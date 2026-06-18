@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Yash Mathur 👋
 
-<!--
-**Yashmathur05/Yashmathur05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
 
-Here are some ideas to get you started:
+💻 Currently working on:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Data Structures & Algorithms
+* C++
+* AI Engineering
+* System Design
+* Network Security
+
+🚀 Featured Projects:
+
+* Deep Packet Inspection (DPI) Engine
+* AI PDF Intelligence System (In Progress)
+
+📚 Currently Learning:
+
+* Advanced DSA
+* AI Engineering
+* Networking Fundamentals
+* Git & GitHub Workflows
+
+🎯 Goal:
+Build strong engineering fundamentals and secure high-impact software engineering opportunities.
+
+⚡ Motto:
+Learn. Build. Improve. Repeat.
