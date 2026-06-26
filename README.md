@@ -8,7 +8,6 @@
 * C++
 * AI Engineering
 * System Design
-* Network Security
 
 🚀 Featured Projects:
 
